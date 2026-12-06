@@ -1,13 +1,13 @@
 {
   "username": "AbdulArshath007",
-  "generated_at": "2026-12-05T20:54:11Z",
+  "generated_at": "2026-12-06T01:56:58Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 239,
-  "active_days": 117,
-  "avg_per_active_day": 2.0,
+  "total_contributions": 234,
+  "active_days": 113,
+  "avg_per_active_day": 2.1,
   "current_streak": {
     "length": 0,
     "start": null,
@@ -15,8 +15,8 @@
   },
   "longest_streak": {
     "length": 4,
-    "start": "2025-12-05",
-    "end": "2025-12-08"
+    "start": "2025-12-15",
+    "end": "2025-12-18"
   },
   "best_day": {
     "date": "2026-09-14",
@@ -24,12 +24,8 @@
   },
   "monthly": [
     {
-      "month": "2025-11",
-      "total": 2
-    },
-    {
       "month": "2025-12",
-      "total": 16
+      "total": 13
     },
     {
       "month": "2026-01",
@@ -81,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 2
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 1
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 1
-    },
-    {
-      "date": "2025-12-06",
-      "count": 1
-    },
     {
       "date": "2025-12-07",
       "count": 1
@@ -1563,6 +1531,10 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
       "count": 0
     }
   ]
